@@ -1,0 +1,19 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.instructions {
+  margin-top: 2rem;
+  color: white;
+  text-align: center;
+  font-size: 0.9rem;
+  opacity: 0.8;
+  max-width: 600px;
+  animation: fadeIn 1s ease 1s both;
+}
